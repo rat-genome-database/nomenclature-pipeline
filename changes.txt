@@ -1,3 +1,6 @@
+Oct 20, 2026
+  migrated to postgres; updated dependencies
+
 May 18, 2026
   selectGoodOrtholog: fixed misleading variable names and comments (mouseOrthologs/humanOrthologs were swapped vs. their SpeciesType args); no behavior change; updated dependencies
 
