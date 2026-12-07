@@ -1,3 +1,6 @@
+Dec 07, 2026
+  fixed summary email recipients on REED; email reports failures; updated dependencies
+
 Oct 20, 2026
   migrated to postgres; updated dependencies
 
